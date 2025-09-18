@@ -1,0 +1,34 @@
+
+{% extends 'base.html' %}
+{% block content %}
+<div class="row">
+  <div class="col-md-6">
+    <div class="card p-3">
+      <h4>{{ patient.name }}</h4>
+      <p><strong>Age:</strong> {{ patient.age or '-' }}</p>
+      <p><strong>Phone:</strong> {{ patient.phone or '-' }}</p>
+      <p><strong>Notes:</strong><br>{{ patient.notes or '-' }}</p>
+      <p class="text-muted small">Added: {{ patient.created_at.strftime('%Y-%m-%d %H:%M') }}</p>
+    </div>
+  </div>
+  <div class="col-md-6">
+    <div class="card p-3">
+      <h5>Appointments</h5>
+      {% if patient.appointments %}
+      <ul class="list-group list-group-flush">
+        {% for a in patient.appointments|sort(attribute='date') %}
+        <li class="list-group-item d-flex justify-content-between">
+          <div>
+            {{ a.date.strftime('%Y-%m-%d %H:%M') }} <div class="small text-muted">{{ a.reason or '' }}</div>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+        <p class="text-muted">No appointments yet.</p>
+      {% endif %}
+      <a class="btn btn-sm btn-outline-primary mt-3" href="{{ url_for('add_appointment') }}">Add Appointment</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

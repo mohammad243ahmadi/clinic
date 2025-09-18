@@ -1,0 +1,28 @@
+
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h3>Appointments</h3>
+  <a class="btn btn-primary" href="{{ url_for('add_appointment') }}">New Appointment</a>
+</div>
+<table class="table table-hover">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Patient</th>
+      <th>Date</th>
+      <th>Reason</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for a in appointments %}
+    <tr>
+      <td>{{ a.id }}</td>
+      <td><a href="{{ url_for('view_patient', patient_id=a.patient.id) }}">{{ a.patient.name }}</a></td>
+      <td>{{ a.date.strftime('%Y-%m-%d %H:%M') }}</td>
+      <td>{{ a.reason or '-' }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

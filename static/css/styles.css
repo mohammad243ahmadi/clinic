@@ -1,0 +1,22 @@
+
+body { background: linear-gradient(180deg,#f7fbff,#ffffff); }
+.card-glow { background: linear-gradient(90deg, rgba(255,255,255,0.9), rgba(250,255,255,0.8)); border-radius: 12px; box-shadow: 0 8px 24px rgba(50,50,93,0.08); }
+
+/* animated table rows */
+.animated-table .table-row { cursor: pointer; transition: transform .18s ease, box-shadow .18s ease; }
+.animated-table .table-row:hover { transform: translateY(-4px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+/* appointment row small hover */
+.appointment-row { transition: background .16s ease; }
+.appointment-row:hover { background: linear-gradient(90deg, rgba(240,248,255,0.6), rgba(255,255,255,0.6)); }
+
+/* count animation */
+.animate-count { font-weight: 700; color: #0b5ed7; }
+
+/* subtle fade-in on card */
+.card { animation: fadeUp .45s ease both; }
+@keyframes fadeUp { from { transform: translateY(8px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+
+/* tiny pulse for new items */
+.pulse { animation: pulse 1.6s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(59,130,246,0.4); } 70% { box-shadow: 0 0 0 10px rgba(59,130,246,0); } 100% { box-shadow: 0 0 0 0 rgba(59,130,246,0); } }
