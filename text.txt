@@ -1,0 +1,28 @@
+project deployment:
+    gather requirement ---> clinc
+                    app ---> gui
+                    website ----->
+                    database:
+                        patient
+                        appointment
+
+    separation todos:
+        1. gui
+        2. database
+        3. website
+
+    deploy:
+        gui ----> setup, executable file
+        website -----> host, domain name
+
+
+    analyses data of afg football team:
+                gather dataset ----> choose dataset
+                                scraping
+                clean data
+                data analyses
+                insight ---> graph
+                report
+
+    test
+    documentation

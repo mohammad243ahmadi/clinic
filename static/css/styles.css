@@ -1,5 +1,7 @@
-
-body { background: linear-gradient(180deg,#f7fbff,#ffffff); }
+body {
+    background: #2A7B9B;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 61%, rgba(204, 199, 157, 1) 100%);
+}
 .card-glow { background: linear-gradient(90deg, rgba(255,255,255,0.9), rgba(250,255,255,0.8)); border-radius: 12px; box-shadow: 0 8px 24px rgba(50,50,93,0.08); }
 
 /* animated table rows */

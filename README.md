@@ -15,17 +15,32 @@ Responsive frontend with Bootstrap 5
 Smooth animations using custom CSS + JavaScript
 
 📂 Project Structure
+
 flask-clinic/
+
+
 ├── app.py                # Main Flask app
+
+├── data.py                # run for making database
+
 ├── requirements.txt      # Dependencies
+
 ├── README.md             # Project overview and setup
+
 ├── DOCUMENTATION.md      # Technical documentation
+
 ├── static/
+
 │   ├── css/
+
 │   │   └── styles.css    # Custom styling
+
 │   └── js/
+
 │       └── main.js       # Custom animations
+
 └── templates/
+
     ├── base.html
     ├── index.html
     ├── patients.html
@@ -35,19 +50,23 @@ flask-clinic/
     └── add_appointment.html
 ⚙️ Installation
 1. Clone the repository
-git clone https://github.com/your-username/flask-clinic.git
+git clone https://github.com/mohammad243ahmadi/clinic.git
 cd flask-clinic
 2. Create a virtual environment (recommended)
+
 python -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
 3. Install dependencies
 pip install -r requirements.txt
 4. Initialize the database
-python -c "from app import db; db.create_all(); print('Database created')"
+
+simplay run the data.py file 
+
 5. Run the server
 flask run
 
-Visit 👉 http://127.0.0.1:5000
+Visit 👉 https://clinic-vrev.onrender.com/  or for local test
+http://127.0.0.1:5000
 
 🛠️ Tech Stack
 

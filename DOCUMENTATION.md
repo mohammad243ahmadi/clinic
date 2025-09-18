@@ -11,6 +11,8 @@ pip (Python package manager)
 
 Virtualenv (recommended)
 
+if you use pycharm pro version make a project for a flask app
+
 3. Database Models
 Patient
 
@@ -42,13 +44,20 @@ created_at (Datetime, auto)
 
 4. Routes
 Route	Method	Description
+
 /	GET	Home page
 /patients	GET	List all patients
+
 /patients/add	GET/POST	Add new patient
+
 /patients/<id>	GET	View patient details
+
 /patients/<id>/delete	GET	Delete patient
+
 /appointments	GET	List appointments
+
 /appointments/add	GET/POST	Schedule new appointment
+
 5. Frontend
 
 Uses Bootstrap 5 for responsive design
